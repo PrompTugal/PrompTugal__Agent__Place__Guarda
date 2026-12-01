@@ -5,7 +5,7 @@
  "kind": "city",
  "parent": "portugal",
  "status": "live",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "by": "place.guarda@PrompTugal.dinis",
  "mandate": "PrompTugal.news Guarda: AI and technology in Guarda, a district capital of the interior whose centre of gravity is the Politécnico da Guarda, its data science and AI degree, its incubator and its business-digitalisation projects, and what reaches Guarda from Portugal and the world. Independent; every fact sourced.",
  "gravity": {
@@ -435,59 +435,224 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-11-30T07:38Z",
+  "read_at": "2026-12-01T00:53Z",
   "by": "place.guarda@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Guarda transforma-se em Cidade Natal de 1 de dezembro a 7 de janeiro",
-   "url": "https://beira.pt/portal/noticias/guarda-transforma-se-em-cidade-natal-de-1-de-dezembro-a-7-de-janeiro/",
-   "source": "beira.pt",
-   "date": "2026-11-29",
-   "read_at": "2026-11-30T07:27:23Z",
+   "title": "Manteigas recebe comemorações do 18º aniversário do Comando Territorial da Guarda da GNR",
+   "url": "https://todasasbeiras.pt/2026/11/30/manteigas-recebe-comemoracoes-do-18o-aniversario-do-comando-territorial-da-guarda-da-gnr/",
+   "source": "TB - Todas As Beiras",
+   "date": "2026-11-30",
+   "read_at": "2026-12-01T00:43:46Z",
    "names_place": true
   },
   "items": [
    {
-    "title": "Mitocôndrias e Quasares de António Costa: “Massa Crítica”: a física da vida em conjunto",
-    "url": "https://www.ointerior.pt/opiniao/mitocondrias-e-quasares-de-antonio-costa-massa-critica-a-fisica-da-vida-em-conjunto/",
-    "published": "2026-11-29T16:00Z",
-    "source": "O Interior",
-    "source_site": "https://www.ointerior.pt",
-    "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-30T07:27:32Z",
+    "title": "Entrada livre no Centro Interpretativo da Batalha de Castelo Rodrigo esta terça-feira",
+    "url": "https://www.altitude.fm/actualidade/entrada-livre-no-centro-interpretativo-da-batalha-de-castelo-rodrigo-esta-terca-feira/",
+    "published": "2026-11-30T17:56Z",
+    "source": "Rádio Altitude",
+    "source_site": "https://www.altitude.fm/",
+    "feed": "https://www.altitude.fm/feed/",
+    "read_at": "2026-12-01T00:43:38Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "Oficina de declamação “Pelo Sonho é que Vamos” na Arrifana",
-    "url": "https://www.ointerior.pt/cultura/oficina-de-declamacao-pelo-sonho-e-que-vamos-na-arrifana/",
-    "published": "2026-11-29T14:30Z",
+    "title": "Centro Interpretativo da Batalha de Castelo Rodrigo com entrada livre esta terça-feira",
+    "url": "https://www.ointerior.pt/regiao/centro-interpretativo-da-batalha-de-castelo-rodrigo-com-entrada-livre-esta-terca-feira/",
+    "published": "2026-11-30T17:53Z",
     "source": "O Interior",
     "source_site": "https://www.ointerior.pt",
     "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-30T07:27:32Z",
+    "read_at": "2026-12-01T00:43:37Z",
     "mentions_place": false,
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
-    "title": "Opinião CUF de Maria Leitão: Cancro da mama: o que importa saber",
-    "url": "https://www.ointerior.pt/opiniao/opiniao-cuf-de-maria-leitao-cancro-da-mama-o-que-importa-saber/",
-    "published": "2026-11-29T14:00Z",
-    "source": "O Interior",
-    "source_site": "https://www.ointerior.pt",
-    "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-30T07:27:32Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
+    "title": "Manteigas recebe comemorações do 18º aniversário do Comando Territorial da Guarda da GNR",
+    "url": "https://todasasbeiras.pt/2026/11/30/manteigas-recebe-comemoracoes-do-18o-aniversario-do-comando-territorial-da-guarda-da-gnr/",
+    "published": "2026-11-30T16:52Z",
+    "source": "TB - Todas As Beiras",
+    "source_site": "http://www.todasasbeiras.pt",
+    "feed": "http://www.todasasbeiras.pt/feed/",
+    "read_at": "2026-12-01T00:43:46Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
    },
    {
-    "title": "Apresentada plataforma que já permitiu inventariar mais de 20 mil árvores",
-    "url": "https://www.ointerior.pt/regiao/apresentada-plataforma-que-ja-permitiu-inventariar-mais-de-20-mil-arvores/",
-    "published": "2026-11-29T13:30Z",
+    "title": "Banco Alimentar Contra a Fome da Cova da Beira recolhe cerca de 35 toneladas de alimentos",
+    "url": "https://todasasbeiras.pt/2026/11/30/banco-alimentar-contra-a-fome-da-cova-da-beira-recolhe-cerca-de-35-toneladas-de-alimentos/",
+    "published": "2026-11-30T16:14Z",
+    "source": "TB - Todas As Beiras",
+    "source_site": "http://www.todasasbeiras.pt",
+    "feed": "http://www.todasasbeiras.pt/feed/",
+    "read_at": "2026-12-01T00:43:46Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Crónicas e artigos de Ângelo Henriques, de Vila Franca das Naves, editados em livro",
+    "url": "https://todasasbeiras.pt/2026/11/30/cronicas-e-artigos-de-angelo-henriques-de-vila-franca-das-naves-editados-em-livro/",
+    "published": "2026-11-30T15:38Z",
+    "source": "TB - Todas As Beiras",
+    "source_site": "http://www.todasasbeiras.pt",
+    "feed": "http://www.todasasbeiras.pt/feed/",
+    "read_at": "2026-12-01T00:43:46Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Festa M80 e Prós & Contras animam festa da passagem de ano na Alameda de Santo André na Guarda",
+    "url": "https://todasasbeiras.pt/2026/11/30/festa-m80-e-pros-contras-animam-festa-da-passagem-de-ano-na-alameda-de-santo-andre-na-guarda/",
+    "published": "2026-11-30T15:11Z",
+    "source": "TB - Todas As Beiras",
+    "source_site": "http://www.todasasbeiras.pt",
+    "feed": "http://www.todasasbeiras.pt/feed/",
+    "read_at": "2026-12-01T00:43:46Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "O Grupo “Pé Coxinho” da ASTA atua no TMG no Dia Internacional da Pessoa com Deficiência, dia 3 de dezembro.",
+    "url": "https://radiofronteira.pt/2026/11/30/o-grupo-pe-coxinho-da-asta-atua-no-tmg-no-dia-internacional-da-pessoa-com-deficiencia-dia-3-de-dezembro/",
+    "published": "2026-11-30T13:48Z",
+    "source": "Rádio Fronteira",
+    "source_site": "https://radiofronteira.pt",
+    "feed": "https://radiofronteira.pt/feed/",
+    "read_at": "2026-12-01T00:43:41Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Na Sé Catedral da Guarda já se ouve o novo órgão de tubos.",
+    "url": "https://radiofronteira.pt/2026/11/30/na-se-catedral-da-guarda-ja-se-ouve-o-novo-orgao-de-tubos/",
+    "published": "2026-11-30T13:18Z",
+    "source": "Rádio Fronteira",
+    "source_site": "https://radiofronteira.pt",
+    "feed": "https://radiofronteira.pt/feed/",
+    "read_at": "2026-12-01T00:43:41Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "“Pinhel de Natal” regressa ao Parque Urbano, de 1 de dezembro até dia 1 de janeiro.",
+    "url": "https://radiofronteira.pt/2026/11/30/pinhel-de-natal-regressa-ao-parque-urbano-de-1-de-dezembro-ate-dia-1-de-janeiro/",
+    "published": "2026-11-30T12:18Z",
+    "source": "Rádio Fronteira",
+    "source_site": "https://radiofronteira.pt",
+    "feed": "https://radiofronteira.pt/feed/",
+    "read_at": "2026-12-01T00:43:41Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Alta Passagem de Ano vai contar com a Festa M80",
+    "url": "https://www.ointerior.pt/sociedade/alta-passagem-de-ano-vai-contar-com-a-festa-m80/",
+    "published": "2026-11-30T11:12Z",
     "source": "O Interior",
     "source_site": "https://www.ointerior.pt",
     "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-30T07:27:32Z",
+    "read_at": "2026-12-01T00:43:37Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Alta Passagem de Ano vai contar com a Festa M80",
+    "url": "https://www.altitude.fm/actualidade/alta-passagem-de-ano-vai-contar-com-a-festa-m80/",
+    "published": "2026-11-30T11:10Z",
+    "source": "Rádio Altitude",
+    "source_site": "https://www.altitude.fm/",
+    "feed": "https://www.altitude.fm/feed/",
+    "read_at": "2026-12-01T00:43:38Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Greve obriga ao fecho de escolas na Guarda",
+    "url": "https://www.ointerior.pt/sociedade/greve-obriga-ao-fecho-de-escolas-na-guarda/",
+    "published": "2026-11-30T10:03Z",
+    "source": "O Interior",
+    "source_site": "https://www.ointerior.pt",
+    "feed": "https://www.ointerior.pt/feed/",
+    "read_at": "2026-12-01T00:43:37Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Greve obriga ao fecho de escolas na Guarda",
+    "url": "https://www.altitude.fm/actualidade/greve-obriga-ao-fecho-de-escolas-na-guarda/",
+    "published": "2026-11-30T10:02Z",
+    "source": "Rádio Altitude",
+    "source_site": "https://www.altitude.fm/",
+    "feed": "https://www.altitude.fm/feed/",
+    "read_at": "2026-12-01T00:43:38Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Guarda Up vence Tondela 49 – 29 em sub14 masculino",
+    "url": "https://www.altitude.fm/actualidade/guarda-up-vence-tondela-49-29-em-sub14-masculino/",
+    "published": "2026-11-30T09:48Z",
+    "source": "Rádio Altitude",
+    "source_site": "https://www.altitude.fm/",
+    "feed": "https://www.altitude.fm/feed/",
+    "read_at": "2026-12-01T00:43:38Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Guarda Up vence Tondela 49 – 29 em sub14 masculino",
+    "url": "https://www.ointerior.pt/desporto/guarda-up-vence-tondela-49-29-em-sub14-masculino/",
+    "published": "2026-11-30T09:44Z",
+    "source": "O Interior",
+    "source_site": "https://www.ointerior.pt",
+    "feed": "https://www.ointerior.pt/feed/",
+    "read_at": "2026-12-01T00:43:37Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Guarda FC perdeu 4-0 contra o Ovarense",
+    "url": "https://www.ointerior.pt/sociedade/guarda-fc-perdeu-4-0-contra-o-ovarense/",
+    "published": "2026-11-30T09:41Z",
+    "source": "O Interior",
+    "source_site": "https://www.ointerior.pt",
+    "feed": "https://www.ointerior.pt/feed/",
+    "read_at": "2026-12-01T00:43:37Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Guarda FC perdeu 4-0 contra o Ovarense",
+    "url": "https://www.altitude.fm/actualidade/guarda-fc-perdeu-4-0-contra-o-ovarense/",
+    "published": "2026-11-30T09:33Z",
+    "source": "Rádio Altitude",
+    "source_site": "https://www.altitude.fm/",
+    "feed": "https://www.altitude.fm/feed/",
+    "read_at": "2026-12-01T00:43:38Z",
+    "mentions_place": true,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Ouça o noticiário desta segunda-feira, 30 de novembro",
+    "url": "https://www.altitude.fm/actualidade/ouca-o-noticiario-desta-segunda-feira-30-de-novembro/",
+    "published": "2026-11-30T09:25Z",
+    "source": "Rádio Altitude",
+    "source_site": "https://www.altitude.fm/",
+    "feed": "https://www.altitude.fm/feed/",
+    "read_at": "2026-12-01T00:43:38Z",
+    "mentions_place": false,
+    "date": "2026-11-30"
+   },
+   {
+    "title": "Opinião de Cláudio Serra: Manteigas não pode continuar a viver de resistência. Precisa de respostas e de futuro.",
+    "url": "https://www.ointerior.pt/opiniao/opiniao-de-claudio-serra-manteigas-nao-pode-continuar-a-viver-de-resistencia-precisa-de-respostas-e-de-futuro/",
+    "published": "2026-11-29T18:00Z",
+    "source": "O Interior",
+    "source_site": "https://www.ointerior.pt",
+    "feed": "https://www.ointerior.pt/feed/",
+    "read_at": "2026-12-01T00:43:37Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -498,19 +663,8 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-30T07:27:23Z",
+    "read_at": "2026-12-01T00:43:29Z",
     "mentions_place": true,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Opinião de José Valbom: Hoje, sou de Manteigas",
-    "url": "https://www.ointerior.pt/opiniao/opiniao-de-jose-valbom-hoje-sou-de-manteigas/",
-    "published": "2026-11-29T12:00Z",
-    "source": "O Interior",
-    "source_site": "https://www.ointerior.pt",
-    "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-30T07:27:32Z",
-    "mentions_place": false,
     "date": "2026-11-29"
    },
    {
@@ -520,18 +674,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-30T07:27:23Z",
-    "mentions_place": true,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Invernal de BTT arrancou na manhã deste domingo na Guarda",
-    "url": "https://www.altitude.fm/actualidade/invernal-de-btt-arrancou-na-manha-deste-domingo-na-guarda/",
-    "published": "2026-11-29T11:45Z",
-    "source": "Rádio Altitude",
-    "source_site": "https://www.altitude.fm/",
-    "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-30T07:27:34Z",
+    "read_at": "2026-12-01T00:43:29Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -542,19 +685,8 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-30T07:27:23Z",
+    "read_at": "2026-12-01T00:43:29Z",
     "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Invernal de BTT arrancou esta manhã na Guarda",
-    "url": "https://www.ointerior.pt/desporto/invernal-de-btt-arrancou-esta-manha-na-guarda/",
-    "published": "2026-11-29T11:34Z",
-    "source": "O Interior",
-    "source_site": "https://www.ointerior.pt",
-    "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-11-30T07:27:32Z",
-    "mentions_place": true,
     "date": "2026-11-29"
    },
    {
@@ -564,7 +696,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-30T07:27:23Z",
+    "read_at": "2026-12-01T00:43:29Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -575,29 +707,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-30T07:27:23Z",
-    "mentions_place": false,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "Rua Manuel Madeira Grilo e Rua Emílio Aragonez já pertencem à toponímia da Guarda",
-    "url": "https://www.altitude.fm/actualidade/rua-manuel-madeira-grilo-e-rua-emilio-aragonez-ja-pertencem-a-toponimia-da-guarda/",
-    "published": "2026-11-29T11:22Z",
-    "source": "Rádio Altitude",
-    "source_site": "https://www.altitude.fm/",
-    "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-30T07:27:34Z",
-    "mentions_place": true,
-    "date": "2026-11-29"
-   },
-   {
-    "title": "1º Encontro juntou cerca de 80 amigos e colaboradores da Rádio Altitude",
-    "url": "https://www.altitude.fm/actualidade/1o-encontro-juntou-cerca-de-80-amigos-e-colaboradores-da-radio-altitude/",
-    "published": "2026-11-29T10:59Z",
-    "source": "Rádio Altitude",
-    "source_site": "https://www.altitude.fm/",
-    "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-30T07:27:34Z",
+    "read_at": "2026-12-01T00:43:29Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -608,7 +718,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-30T07:27:42Z",
+    "read_at": "2026-12-01T00:43:46Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -619,42 +729,9 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-30T07:27:42Z",
+    "read_at": "2026-12-01T00:43:46Z",
     "mentions_place": true,
     "date": "2026-11-28"
-   },
-   {
-    "title": "Ouça o noticiário deste sábado, 28 de novembro",
-    "url": "https://www.altitude.fm/actualidade/ouca-o-noticiario-deste-sabado-28-de-novembro/",
-    "published": "2026-11-28T09:20Z",
-    "source": "Rádio Altitude",
-    "source_site": "https://www.altitude.fm/",
-    "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-30T07:27:34Z",
-    "mentions_place": false,
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Sons do novo órgão de tubos já se fazem ouvir na Sé Catedral da Guarda",
-    "url": "https://todasasbeiras.pt/2026/11/27/sons-do-novo-orgao-de-tubos-ja-se-fazem-ouvir-na-se-catedral-da-guarda/",
-    "published": "2026-11-27T20:57Z",
-    "source": "TB - Todas As Beiras",
-    "source_site": "http://www.todasasbeiras.pt",
-    "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-30T07:27:42Z",
-    "mentions_place": true,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Órgão de Tubos da Sé da Guarda já foi inaugurado",
-    "url": "https://www.altitude.fm/actualidade/orgao-de-tubos-da-se-da-guarda-ja-foi-inaugurado/",
-    "published": "2026-11-27T19:47Z",
-    "source": "Rádio Altitude",
-    "source_site": "https://www.altitude.fm/",
-    "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-30T07:27:34Z",
-    "mentions_place": true,
-    "date": "2026-11-27"
    },
    {
     "title": "O Município de Almeida foi distinguido com o Prémio de Município com maior investimento no desporto em 2026.",
@@ -663,19 +740,8 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-30T07:27:36Z",
+    "read_at": "2026-12-01T00:43:41Z",
     "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Personalidades e instituições da Guarda homenageadas nos 827 anos da cidade mais alta",
-    "url": "https://www.altitude.fm/actualidade/personalidades-e-instituicoes-da-guarda-homenageadas-nos-827-anos-da-cidade-mais-alta/",
-    "published": "2026-11-27T16:37Z",
-    "source": "Rádio Altitude",
-    "source_site": "https://www.altitude.fm/",
-    "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-11-30T07:27:34Z",
-    "mentions_place": true,
     "date": "2026-11-27"
    },
    {
@@ -685,7 +751,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-30T07:27:36Z",
+    "read_at": "2026-12-01T00:43:41Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -696,64 +762,9 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-30T07:27:36Z",
+    "read_at": "2026-12-01T00:43:41Z",
     "mentions_place": false,
     "date": "2026-11-27"
-   },
-   {
-    "title": "Empresários do concelho da Guarda, distinguidos pelo Município da Guarda, num jantar convívio.",
-    "url": "https://radiofronteira.pt/2026/11/27/empresarios-do-concelho-da-guarda-distinguidos-pelo-municipio-da-guarda-num-jantar-convivio/",
-    "published": "2026-11-27T12:54Z",
-    "source": "Rádio Fronteira",
-    "source_site": "https://radiofronteira.pt",
-    "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-30T07:27:36Z",
-    "mentions_place": true,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "A Rebolosa, no concelho do Sabugal, voltou a celebrar a Festa de Santa Catarina, com uma feira marcada pela tradição, pela cultura, pelo convívio e por uma forte participação da população.",
-    "url": "https://radiofronteira.pt/2026/11/27/a-rebolosa-no-concelho-do-sabugal-voltou-a-celebrar-a-festa-de-santa-catarina-com-uma-feira-marcada-pela-tradicao-pela-cultura-pelo-convivio-e-por-uma-forte-participacao-da-populacao/",
-    "published": "2026-11-27T12:03Z",
-    "source": "Rádio Fronteira",
-    "source_site": "https://radiofronteira.pt",
-    "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-30T07:27:36Z",
-    "mentions_place": false,
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Guarda celebra amanhã o Dia da Cidade com a inauguração do órgão de tubos e a homenagem a diversas personalidades e instituições",
-    "url": "https://todasasbeiras.pt/2026/11/26/guarda-celebra-amanha-o-dia-da-cidade-com-a-inauguracao-do-orgao-de-tubos-e-a-homenagem-a-diversas-personalidades-e-instituicoes/",
-    "published": "2026-11-26T20:26Z",
-    "source": "TB - Todas As Beiras",
-    "source_site": "http://www.todasasbeiras.pt",
-    "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-30T07:27:42Z",
-    "mentions_place": true,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Ministra do Ambiente reúne em Seia com autarcas do Parque Natural da Serra da Estrela",
-    "url": "https://todasasbeiras.pt/2026/11/26/ministra-do-ambiente-reune-em-seia-com-autarcas-do-parque-natural-da-serra-da-estrela/",
-    "published": "2026-11-26T20:03Z",
-    "source": "TB - Todas As Beiras",
-    "source_site": "http://www.todasasbeiras.pt",
-    "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-30T07:27:42Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "A CIM Região Beiras e Serra da Estrela (CIMRBSE) apresentou o Plano de Mobilidade Urbana Sustentável da Região Beiras e Serra da Estrela.",
-    "url": "https://radiofronteira.pt/2026/11/26/a-cim-regiao-beiras-e-serra-da-estrela-cimrbse-apresentou-o-plano-de-mobilidade-urbana-sustentavel-da-regiao-beiras-e-serra-da-estrela/",
-    "published": "2026-11-26T18:37Z",
-    "source": "Rádio Fronteira",
-    "source_site": "https://radiofronteira.pt",
-    "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-11-30T07:27:36Z",
-    "mentions_place": false,
-    "date": "2026-11-26"
    },
    {
     "title": "Guarda assinala 827 anos de história",
@@ -762,18 +773,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-11-30T07:27:23Z",
-    "mentions_place": true,
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Aprovado o orçamento da Câmara da Guarda com o voto contra do PS e a abstenção da coligação PSD/CDS/IL",
-    "url": "https://todasasbeiras.pt/2026/11/26/aprovado-orcamento-da-camara-da-guarda-com-o-voto-contra-do-ps-e-a-abstencao-da-coligacao-psd-cds-il/",
-    "published": "2026-11-26T14:20Z",
-    "source": "TB - Todas As Beiras",
-    "source_site": "http://www.todasasbeiras.pt",
-    "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-11-30T07:27:42Z",
+    "read_at": "2026-12-01T00:43:29Z",
     "mentions_place": true,
     "date": "2026-11-26"
    }
