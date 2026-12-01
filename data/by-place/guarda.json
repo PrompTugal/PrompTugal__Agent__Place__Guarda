@@ -435,7 +435,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-12-01T00:53Z",
+  "read_at": "2026-12-01T07:39Z",
   "by": "place.guarda@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -443,7 +443,7 @@
    "url": "https://todasasbeiras.pt/2026/11/30/manteigas-recebe-comemoracoes-do-18o-aniversario-do-comando-territorial-da-guarda-da-gnr/",
    "source": "TB - Todas As Beiras",
    "date": "2026-11-30",
-   "read_at": "2026-12-01T00:43:46Z",
+   "read_at": "2026-12-01T07:27:57Z",
    "names_place": true
   },
   "items": [
@@ -454,7 +454,7 @@
     "source": "Rádio Altitude",
     "source_site": "https://www.altitude.fm/",
     "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-12-01T00:43:38Z",
+    "read_at": "2026-12-01T07:27:48Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -465,7 +465,7 @@
     "source": "O Interior",
     "source_site": "https://www.ointerior.pt",
     "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-12-01T00:43:37Z",
+    "read_at": "2026-12-01T07:27:47Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -476,7 +476,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-12-01T00:43:46Z",
+    "read_at": "2026-12-01T07:27:57Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -487,7 +487,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-12-01T00:43:46Z",
+    "read_at": "2026-12-01T07:27:57Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -498,7 +498,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-12-01T00:43:46Z",
+    "read_at": "2026-12-01T07:27:57Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -509,7 +509,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-12-01T00:43:46Z",
+    "read_at": "2026-12-01T07:27:57Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -520,7 +520,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-12-01T00:43:41Z",
+    "read_at": "2026-12-01T07:27:51Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -531,7 +531,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-12-01T00:43:41Z",
+    "read_at": "2026-12-01T07:27:51Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -542,7 +542,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-12-01T00:43:41Z",
+    "read_at": "2026-12-01T07:27:51Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -553,7 +553,7 @@
     "source": "O Interior",
     "source_site": "https://www.ointerior.pt",
     "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-12-01T00:43:37Z",
+    "read_at": "2026-12-01T07:27:47Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -564,7 +564,7 @@
     "source": "Rádio Altitude",
     "source_site": "https://www.altitude.fm/",
     "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-12-01T00:43:38Z",
+    "read_at": "2026-12-01T07:27:48Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -575,7 +575,7 @@
     "source": "O Interior",
     "source_site": "https://www.ointerior.pt",
     "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-12-01T00:43:37Z",
+    "read_at": "2026-12-01T07:27:47Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -586,7 +586,7 @@
     "source": "Rádio Altitude",
     "source_site": "https://www.altitude.fm/",
     "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-12-01T00:43:38Z",
+    "read_at": "2026-12-01T07:27:48Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -597,7 +597,7 @@
     "source": "Rádio Altitude",
     "source_site": "https://www.altitude.fm/",
     "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-12-01T00:43:38Z",
+    "read_at": "2026-12-01T07:27:48Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -608,7 +608,7 @@
     "source": "O Interior",
     "source_site": "https://www.ointerior.pt",
     "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-12-01T00:43:37Z",
+    "read_at": "2026-12-01T07:27:47Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -619,7 +619,7 @@
     "source": "O Interior",
     "source_site": "https://www.ointerior.pt",
     "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-12-01T00:43:37Z",
+    "read_at": "2026-12-01T07:27:47Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -630,7 +630,7 @@
     "source": "Rádio Altitude",
     "source_site": "https://www.altitude.fm/",
     "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-12-01T00:43:38Z",
+    "read_at": "2026-12-01T07:27:48Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -641,7 +641,7 @@
     "source": "Rádio Altitude",
     "source_site": "https://www.altitude.fm/",
     "feed": "https://www.altitude.fm/feed/",
-    "read_at": "2026-12-01T00:43:38Z",
+    "read_at": "2026-12-01T07:27:48Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -652,7 +652,7 @@
     "source": "O Interior",
     "source_site": "https://www.ointerior.pt",
     "feed": "https://www.ointerior.pt/feed/",
-    "read_at": "2026-12-01T00:43:37Z",
+    "read_at": "2026-12-01T07:27:47Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -663,7 +663,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-12-01T00:43:29Z",
+    "read_at": "2026-12-01T07:27:42Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -674,7 +674,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-12-01T00:43:29Z",
+    "read_at": "2026-12-01T07:27:42Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -685,7 +685,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-12-01T00:43:29Z",
+    "read_at": "2026-12-01T07:27:42Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -696,7 +696,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-12-01T00:43:29Z",
+    "read_at": "2026-12-01T07:27:42Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -707,7 +707,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-12-01T00:43:29Z",
+    "read_at": "2026-12-01T07:27:42Z",
     "mentions_place": false,
     "date": "2026-11-29"
    },
@@ -718,7 +718,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-12-01T00:43:46Z",
+    "read_at": "2026-12-01T07:27:57Z",
     "mentions_place": true,
     "date": "2026-11-29"
    },
@@ -729,7 +729,7 @@
     "source": "TB - Todas As Beiras",
     "source_site": "http://www.todasasbeiras.pt",
     "feed": "http://www.todasasbeiras.pt/feed/",
-    "read_at": "2026-12-01T00:43:46Z",
+    "read_at": "2026-12-01T07:27:57Z",
     "mentions_place": true,
     "date": "2026-11-28"
    },
@@ -740,7 +740,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-12-01T00:43:41Z",
+    "read_at": "2026-12-01T07:27:51Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -751,7 +751,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-12-01T00:43:41Z",
+    "read_at": "2026-12-01T07:27:51Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -762,7 +762,7 @@
     "source": "Rádio Fronteira",
     "source_site": "https://radiofronteira.pt",
     "feed": "https://radiofronteira.pt/feed/",
-    "read_at": "2026-12-01T00:43:41Z",
+    "read_at": "2026-12-01T07:27:51Z",
     "mentions_place": false,
     "date": "2026-11-27"
    },
@@ -773,7 +773,7 @@
     "source": "beira.pt",
     "source_site": "https://beira.pt/",
     "feed": "https://beira.pt/feed/",
-    "read_at": "2026-12-01T00:43:29Z",
+    "read_at": "2026-12-01T07:27:42Z",
     "mentions_place": true,
     "date": "2026-11-26"
    }
